@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulrahman Mohamed - Cyber Security Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-cyber {
+            background-color: #0a0a0a;
+            background-image:
+                radial-gradient(at 27% 37%, hsla(215,98%,43%,0.1) 0px, transparent 50%),
+                radial-gradient(at 97% 21%, hsla(125,98%,43%,0.1) 0px, transparent 50%),
+                radial-gradient(at 70% 94%, hsla(204, 100%, 50%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 33% 50%, hsla(220,98%,43%,0.1) 0px, transparent 50%),
+                radial-gradient(at 75% 50%, hsla(340,98%,43%,0.1) 0px, transparent 50%),
+                radial-gradient(at 55% 52%, hsla(355,98%,43%,0.1) 0px, transparent 50%);
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(0, 192, 255, 0.6), 0 0 20px rgba(0, 192, 255, 0.4);
+        }
+        .card {
+            background: rgba(17, 24, 39, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(55, 65, 81, 0.5);
+        }
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #38bdf8;
+            transition: width 0.3s;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #38bdf8;
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-cyber text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black text-white tracking-wider">AM.</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+             <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed top-0 left-0 w-full h-full bg-gray-900 bg-opacity-95 z-40">
+        <div class="flex flex-col items-center justify-center h-full">
+            <a href="#home" class="nav-link-mobile text-2xl py-4">Home</a>
+            <a href="#about" class="nav-link-mobile text-2xl py-4">About</a>
+            <a href="#experience" class="nav-link-mobile text-2xl py-4">Experience</a>
+            <a href="#education" class="nav-link-mobile text-2xl py-4">Education</a>
+            <a href="#contact" class="nav-link-mobile text-2xl py-4">Contact</a>
+        </div>
+    </div>
+
+
+    <main class="container mx-auto px-6">
+        <!-- Home Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center text-center">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-7xl font-black text-white leading-tight mb-4">
+                    <span class="text-glow">Cyber Security</span> & Network Engineering
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 mb-8">
+                    Abdulrahman Mohamed | Building and defending digital fortresses.
+                </p>
+                <a href="#about" class="bg-sky-500 text-white font-bold py-3 px-8 rounded-full hover:bg-sky-600 transition duration-300 transform hover:scale-105">
+                    Explore My Profile
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white text-glow">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3 text-center">
+                     <img src="https://placehold.co/400x400/111827/38bdf8?text=AM" alt="Abdulrahman Mohamed" class="rounded-full mx-auto border-4 border-sky-500/50">
+                </div>
+                <div class="md:w-2/3">
+                    <div class="card p-8 rounded-lg">
+                        <p class="text-lg text-gray-300 leading-relaxed">
+                            Hello, my name is Abdulrahman Mohamed. I am 21 years old and I am a Network Security Engineer skilled in protecting and optimizing network infrastructure. I'm passionate about cybersecurity, network design, and Python automation, with a focus on building secure, high-performance systems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white text-glow">Work Experience</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="card p-8 rounded-lg relative">
+                    <div class="absolute top-0 left-0 -ml-4 mt-4 w-8 h-8 bg-sky-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-sky-400 mb-1">July 2023 - Present</p>
+                    <h3 class="text-2xl font-bold text-white mb-2">Fortinet Cybersecurity Engineer</h3>
+                    <p class="text-lg text-gray-400">Egypt Digital Youth Pioneers</p>
+                    <ul class="mt-4 list-disc list-inside text-gray-300">
+                        <li>Monitored network traffic for suspicious activity.</li>
+                        <li>Implemented and maintained security measures.</li>
+                        <li>Conducted vulnerability assessments and penetration testing.</li>
+                        <li>Responded to security incidents and breaches.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white text-glow">Education</h2>
+            <div class="max-w-3xl mx-auto">
+                 <div class="card p-8 rounded-lg relative">
+                    <div class="absolute top-0 left-0 -ml-4 mt-4 w-8 h-8 bg-sky-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-sky-400 mb-1">Graduated 2022</p>
+                    <h3 class="text-2xl font-bold text-white mb-2">Bachelor of Science in Electronics and Communication Engineering</h3>
+                    <p class="text-lg text-gray-400">Tanta University</p>
+                    <p class="mt-4 text-gray-300">Focused on network protocols, data structures, and foundational principles of digital communication and security.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 text-center">
+            <h2 class="text-4xl font-bold text-white mb-4 text-glow">Get In Touch</h2>
+            <p class="text-lg text-gray-400 mb-8 max-w-2xl mx-auto">I'm always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious vision. Feel free to reach out.</p>
+            <a href="mailto:ab.aboalii24@gmail.com" class="bg-transparent border-2 border-sky-500 text-sky-500 font-bold py-3 px-8 rounded-full hover:bg-sky-500 hover:text-white transition duration-300 transform hover:scale-105">
+                Email Me
+            </a>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 mt-20">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; 2025 Abdulrahman Mohamed. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Navigation Scroll Handling ---
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-gray-900', 'bg-opacity-80', 'backdrop-blur-sm', 'shadow-lg');
+            } else {
+                header.classList.remove('bg-gray-900', 'bg-opacity-80', 'backdrop-blur-sm', 'shadow-lg');
+            }
+        });
+
+        // --- Active Nav Link on Scroll ---
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 60) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // --- Mobile Menu Toggle ---
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileNavLinks = document.querySelectorAll('.nav-link-mobile');
+
+        const toggleMenu = () => {
+            mobileMenu.classList.toggle('hidden');
+        };
+
+        mobileMenuButton.addEventListener('click', toggleMenu);
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+    </script>
+</body>
+</html>
